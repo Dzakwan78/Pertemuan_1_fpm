@@ -4,7 +4,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 
 //PERBAIKAN IMPORT PATHsesuai struktur folder di VS Code
-import { Book } from './entities/book-entity.js';
+import { Book } from './entities/book.entity.js';
 import { CreateBookDto } from './dto/create-book.dto.js';
 import { UpdateBookDto } from './dto/update-book.dto.js';
 

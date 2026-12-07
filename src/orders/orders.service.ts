@@ -5,7 +5,7 @@ import { CreateOrderDto } from './dto/create-order.dto.js';
 import { UpdateOrderDto } from './dto/update-order.dto.js';
 import { Order } from './entities/order.entity.js';
 import { Customer } from '../customers/entities/customer.entity.js';
-import { Book } from '../books/entities/book-entity.js';
+import { Book } from '../books/entities/book.entity.js';
 import { OrderItem } from '../order_items/entities/order_item.entity.js';
 
 @Injectable()

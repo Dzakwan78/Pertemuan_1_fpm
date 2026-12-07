@@ -19,6 +19,8 @@ import { CustomersModule } from './customers/customers.module.js';
 import { CustomerAddressesModule } from './customer_addresses/customer_addresses.module.js';
 import { CategoriesModule } from './categories/categories.module.js';
 import { PublishersModule } from './publishers/publishers.module.js';
+import { RolesModule } from './roles/roles.module.js';
+import { PermissionsModule } from './permissions/permissions.module.js';
 
 @Module({
   imports: [
@@ -48,7 +50,7 @@ import { PublishersModule } from './publishers/publishers.module.js';
         password: configService.getOrThrow<string>('DB_PASSWORD'),
         database: configService.getOrThrow<string>('DB_DATABASE'),
         autoLoadEntities: true,
-        synchronize: true,
+        synchronize: false,
       }),
     }),
 
@@ -66,6 +68,8 @@ import { PublishersModule } from './publishers/publishers.module.js';
     BookAuthorsModule,
     PaymentsModule,
     ShipmentsModule,
+    RolesModule,
+    PermissionsModule,
   ],
   controllers: [AppController],
   providers: [AppService],

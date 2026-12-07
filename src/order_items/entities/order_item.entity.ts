@@ -1,6 +1,6 @@
 import { Column, Entity, JoinColumn, ManyToOne, PrimaryGeneratedColumn, } from 'typeorm';
 import { Order } from '../../orders/entities/order.entity.js';
-import { Book } from '../../books/entities/book-entity.js';
+import { Book } from '../../books/entities/book.entity.js';
 import type { Relation } from 'typeorm';
 
 @Entity({ name: 'order_items' })

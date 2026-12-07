@@ -1,7 +1,7 @@
 // Tugas No 4
 
 import { Column, CreateDateColumn, Entity, OneToMany, PrimaryGeneratedColumn, UpdateDateColumn, } from 'typeorm';
-import { Book } from '../../books/entities/book-entity.js';
+import { Book } from '../../books/entities/book.entity.js';
 
 @Entity({ name: 'publishers' })
 export class Publisher {
